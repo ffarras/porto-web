@@ -1,4 +1,5 @@
-<html>
+<!doctype html>
+<html lang="en">
 
 <head>
     <title>About - Faishal Farras</title>
@@ -21,58 +22,45 @@
     <meta name="twitter:image" content="https://mfaishalf.com/resources/OG-Image.png">
 
     <meta charset="UTF-8">
-    <link rel="icon" href="../resources/favicon.ico">
+    <link rel="icon" href="/resources/favicon.ico">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="../style/tailwind.css" rel="stylesheet">
-    <link href="../style/index.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <link rel="stylesheet" href="/style/tailwind.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Momo+Trust+Sans:wght@400;500;600;700&display=swap">
     <script defer src="https://cloud.umami.is/script.js"
         data-website-id="012f7dfe-f1fb-4119-9e3e-c40cc86e60bc"></script>
+    <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("js")</script>
+    <link rel="stylesheet" href="/style/motion.css">
 </head>
 
-<body class="font-sans bg-white">
-    <header
-        class="flex flex-col gap-3 lg:flex-row justify-between p-4 sm:py-6 md:px-24 lg:px-36 xl:px-48 2xl:px-56 align-center flex-wrap border-b border-slate-300">
-        <a href="/">
-            <div class="flex gap-4 items-center justify-center">
-                <h1 class="text-2xl font-semibold">Faishal Farras</h1>
-                <h2 class="text-md text-slate-600">UI/UX Engineer</h2>
-            </div>
-        </a>
-        <nav class="flex align-center justify-center w-full lg:w-fit text-slate-600">
-            <ul class="flex flex-row gap-1 sm:gap-5 xl:gap-7 items-end sm:items-center font-medium">
-                <li class="">
-                    <a class="flex px-2.5 py-1.5 hover:text-slate-900 rounded align-center flex justify-center"
-                        href="/works">Works</a>
-                </li>
-                <li class="">
-                    <a class="flex px-2.5 py-1.5 hover:text-slate-900 bg-slate-200 rounded align-center flex justify-center"
-                        href="">About</a>
-                </li>
-          
-                <li class="">
-                    <a class="flex px-2.5 py-1.5 hover:text-slate-900 rounded align-center flex justify-center"
-                        href="https://mfaishalf.com/resume" target="_blank">Resume</a>
-                </li>
-            </ul>
-        </nav>
+<body class="font-sans bg-paper text-ink min-h-screen flex flex-col">
+    <header class="wrap">
+        <div class="flex items-baseline justify-between py-6 md:py-8 text-sm">
+            <a href="/" class="font-medium text-ink tracking-tight">Faishal Farras</a>
+            <nav aria-label="Main"><ul class="flex gap-6 md:gap-8">
+                <li><a class="text-muted hover:text-ink transition-colors" href="/works/">Works</a></li>
+                <li><a class="text-ink transition-colors" aria-current="page" href="/about/">About</a></li>
+                <li><a class="text-muted hover:text-ink transition-colors" href="https://mfaishalf.com/resume" target="_blank">Resume</a></li>
+            </ul></nav>
+        </div>
     </header>
 
-    <main class="py-20 pt-16 px-8 md:px-24 md:pt-6 lg:px-36 xl:px-48 2xl:px-56 pb-28">
-        <h1 class="text-5xl font-semibold py-8 lg:py-12 text-slate-900 text-balance lg:leading-tight">
+    <main class="wrap flex-1 pb-8">
+        <h1 class="text-5xl md:text-7xl font-medium tracking-tight leading-[1.02] pt-12 md:pt-20 pb-10 md:pb-14 max-w-3xl text-balance">
             Hey, I'm Faishal. <br> Where design and engineering meet.
         </h1>
 
-        <section class="flex flex-col gap-8 py-8 w-full lg:w-2/3">
-            <img src="../resources/1672193209311.jpg" alt="" class="size-2/3 xs:size-2/5 xl:size-1/4 rounded-xl">
-            <div class="flex flex-col gap-6 md:gap-4 text-slate-700">
+        <section class="flex flex-col gap-8 py-8 md:py-10 border-t border-hair max-w-2xl">
+            <img src="/resources/1672193209311.jpg" alt="" class="size-2/3 xs:size-2/5 xl:size-1/4 rounded-xl">
+            <div class="flex flex-col gap-6 md:gap-4 text-slate-700 text-lg leading-relaxed">
                 <p>I'm a UI/UX Designer and Engineer with over three years of experience designing and building digital
                     products. My work combines user experience design, frontend development, WordPress solutions, and
                     web
                     server management, with a focus on translating business requirements into functional, intuitive
                     interfaces.</p>
                 <p>I started my career as a UI/UX Designer at <a href="https://www.linkedin.com/company/pt-beomho-ts"
-                        class="hover:text-slate-900 font-medium underline underline-offset-4" target="_blank">Beomho
+                        class="text-ink font-medium underline underline-offset-4 decoration-hair hover:decoration-accent hover:text-accent" target="_blank">Beomho
                         TS</a>, working on dashboards and information systems for industrial and government
                     clients. I supported a team of 4 designers and collaborated with project managers and developers
                     in
@@ -82,7 +70,7 @@
                     and Tailwind CSS.</p>
                 <p>I later expanded into WordPress development, working on e-commerce solutions before joining <a
                         href="https://lenterateknologi.com/"
-                        class="hover:text-slate-900 font-medium underline underline-offset-4" target="_blank">Lentera
+                        class="text-ink font-medium underline underline-offset-4 decoration-hair hover:decoration-accent hover:text-accent" target="_blank">Lentera
                         Teknologi</a>. Here, I worked on production
                     website development and maintenance, WordPress plugin customization, internal business application
                     design, and Linux-based web server management.</p>
@@ -94,9 +82,9 @@
             </div>
         </section>
 
-        <section class="flex flex-col gap-6 py-8 w-full lg:w-2/3">
-            <h2 class="text-2xl font-semibold text-slate-900">Some things I've worked on</h2>
-            <ul class="flex flex-col gap-6 md:gap-4 text-slate-700 list-disc pl-5 marker:text-slate-400">
+        <section class="flex flex-col gap-6 py-8 md:py-10 border-t border-hair max-w-2xl">
+            <h2 class="text-sm text-muted pb-1">Some things I've worked on</h2>
+            <ul class="flex flex-col gap-6 md:gap-4 text-slate-700 text-lg leading-relaxed list-disc pl-5 marker:text-slate-400">
                 <li><span class="font-medium text-slate-900">UI/UX and frontend</span> - designed dashboards and
                     information systems for industrial, government, and enterprise use, with responsive web and mobile
                     implementations using Figma, React.js, React Native, and Tailwind CSS.</li>
@@ -116,61 +104,56 @@
             </ul>
         </section>
 
-        <section class="flex flex-col gap-6 py-8 w-full lg:w-2/3">
-            <h2 class="text-2xl font-semibold text-slate-900">Outside of work</h2>
-            <div class="flex flex-col gap-6 md:gap-4 text-slate-700">
+        <section class="flex flex-col gap-6 py-8 md:py-10 border-t border-hair max-w-2xl">
+            <h2 class="text-sm text-muted pb-1">Outside of work</h2>
+            <div class="flex flex-col gap-6 md:gap-4 text-slate-700 text-lg leading-relaxed">
                 <p>I enjoy running, from regular weekend runs to pushing for personal bests in half-marathon races
                     (while still keeping it fun). In 2026, I've participated in 5 half-marathon races, with my
-                    current PB of 2:22:13 set at <a href="https://results.scorenow.co.id/myresults.aspx?CId=19723&RId=337&EId=1&AId=778414" class="hover:text-slate-900 font-medium underline underline-offset-4" target="_blank">Jakarta Running Festival 2026</a>, the only <a href="https://worldathletics.org/competition/calendar-results?regionId=2&regionType=area&disciplineId=2&startDate=2026-10-24&endDate=2026-10-24" class="hover:text-slate-900 font-medium underline underline-offset-4" target="_blank">World Athletics Gold Label</a> half-marathon race in Indonesia that year and the highest-certified half-marathon event in the country.</p>
+                    current PB of 2:22:13 set at <a href="https://results.scorenow.co.id/myresults.aspx?CId=19723&RId=337&EId=1&AId=778414" class="text-ink font-medium underline underline-offset-4 decoration-hair hover:decoration-accent hover:text-accent" target="_blank">Jakarta Running Festival 2026</a>, the only <a href="https://worldathletics.org/competition/calendar-results?regionId=2&regionType=area&disciplineId=2&startDate=2026-10-24&endDate=2026-10-24" class="text-ink font-medium underline underline-offset-4 decoration-hair hover:decoration-accent hover:text-accent" target="_blank">World Athletics Gold Label</a> half-marathon race in Indonesia that year and the highest-certified half-marathon event in the country.</p>
                 <p>I also watch movies and TV series and write reviews about them on my <a
                         href="https://letterboxd.com/mfaishalf/"
-                        class="hover:text-slate-900 font-medium underline underline-offset-4"
+                        class="text-ink font-medium underline underline-offset-4 decoration-hair hover:decoration-accent hover:text-accent"
                         target="_blank">Letterboxd</a>.</p>
             </div>
         </section>
 
-        <section class="flex flex-col gap-6 py-8 w-full lg:w-2/3">
-            <h2 class="text-2xl font-semibold text-slate-900">Tools I've worked with</h2>
-            <dl class="flex flex-col gap-6 md:gap-4 text-slate-700">
+        <section class="flex flex-col gap-6 py-8 md:py-10 border-t border-hair max-w-2xl">
+            <h2 class="text-sm text-muted pb-1">Tools I've worked with</h2>
+            <dl class="flex flex-col gap-6 md:gap-4 text-slate-700 text-lg leading-relaxed">
                 <div>
-                    <dt class="font-medium text-slate-900">Design</dt>
+                    <dt class="font-medium text-ink">Design</dt>
                     <dd>Figma, Adobe Creative Suite</dd>
                 </div>
                 <div>
-                    <dt class="font-medium text-slate-900">Frontend</dt>
+                    <dt class="font-medium text-ink">Frontend</dt>
                     <dd>HTML, CSS, JavaScript, React.js, React Native, Tailwind CSS, Bootstrap</dd>
                 </div>
                 <div>
-                    <dt class="font-medium text-slate-900">Web development</dt>
+                    <dt class="font-medium text-ink">Web development</dt>
                     <dd>WordPress, Elementor, WPBakery, WooCommerce, PHP</dd>
                 </div>
                 <div>
-                    <dt class="font-medium text-slate-900">Server and security</dt>
+                    <dt class="font-medium text-ink">Server and security</dt>
                     <dd>Linux/Ubuntu, Apache, Fail2ban, Cloudflare</dd>
                 </div>
                 <div>
-                    <dt class="font-medium text-slate-900">Data and productivity</dt>
+                    <dt class="font-medium text-ink">Data and productivity</dt>
                     <dd>Excel, Google Sheets, Git, GitHub, Notion</dd>
                 </div>
             </dl>
         </section>
     </main>
 
-    <footer
-        class="flex flex-col md:px-24 lg:px-36 xl:px-48 2xl:px-56 lg:flex-row lg:justify-between items-center px-4 sm:py-7 py-4 gap-4 border-t border-slate-300">
-        <ul class="flex flex-row gap-0.5 md:gap-2 text-slate-600">
-            <li>
-                <a class="hover:text-slate-900 px-2.5 py-1.5 rounded underline underline-offset-4"
-                    href="mailto:ffarras00@gmail.com">Email</a>
-            </li>
-            <li>
-                <a class="hover:text-slate-900 px-2.5 py-1.5 rounded underline underline-offset-4"
-                    href="https://linkedin.com/in/mfaishalf" target="_blank">Linkedin</a>
-            </li>
-        </ul>
-        <span class="text-slate-400 text-center text-pretty lg:order-first">version one. made with love (and
-            tailwind)</span>
+    <footer class="wrap mt-24 md:mt-32">
+        <div class="flex flex-col gap-2 sm:flex-row sm:justify-between border-t border-hair py-8 text-sm text-muted">
+            <span>&copy; Faishal Farras &middot; Jakarta</span>
+            <ul class="flex gap-6">
+                <li><a class="hover:text-accent transition-colors" href="mailto:ffarras00@gmail.com">Email</a></li>
+                <li><a class="hover:text-accent transition-colors" href="https://linkedin.com/in/mfaishalf" target="_blank">LinkedIn</a></li>
+            </ul>
+        </div>
     </footer>
+    <script src="/js/motion.js"></script>
 </body>
 
 </html>

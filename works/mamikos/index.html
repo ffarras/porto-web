@@ -1,4 +1,5 @@
-<html>
+<!doctype html>
+<html lang="en">
 
 <head>
     <title>Mamikos Mobile App Revamp (Case Study) - Faishal Farras</title>
@@ -21,54 +22,41 @@
     <meta name="twitter:image" content="https://mfaishalf.com/resources/OG-Image.png">
 
     <meta charset="UTF-8">
-    <link rel="icon" href="../../resources/favicon.ico">
+    <link rel="icon" href="/resources/favicon.ico">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="../../style/tailwind.css" rel="stylesheet">
-    <link href="../../style/index.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <link rel="stylesheet" href="/style/tailwind.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Momo+Trust+Sans:wght@400;500;600;700&display=swap">
     <script defer src="https://cloud.umami.is/script.js"
         data-website-id="012f7dfe-f1fb-4119-9e3e-c40cc86e60bc"></script>
+    <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("js")</script>
+    <link rel="stylesheet" href="/style/motion.css">
 </head>
 
-<body class="font-sans bg-white">
-    <header
-        class="flex flex-col gap-3 lg:flex-row justify-between p-4 sm:py-6 md:px-24 lg:px-36 xl:px-48 2xl:px-56 align-center flex-wrap border-b border-slate-200">
-        <a href="/">
-            <div class="flex gap-4 items-center justify-center">
-                <h1 class="text-2xl font-semibold">Faishal Farras</h1>
-                <h2 class="text-md text-slate-600">UI/UX Engineer</h2>
-            </div>
-        </a>
-        <nav class="flex align-center justify-center w-full lg:w-fit">
-            <ul class="flex flex-row gap-1 sm:gap-5 xl:gap-7 items-end sm:items-center font-medium text-slate-600">
-                <li class="">
-                    <a class="flex px-2.5 py-1.5 hover:text-slate-900 rounded bg-slate-200 align-center flex justify-center"
-                        href="/works">Works</a>
-                </li>
-                <li class="">
-                    <a class="flex px-2.5 py-1.5 hover:text-slate-900 rounded align-center flex justify-center"
-                        href="/about">About</a>
-                </li>
-          
-                <li class="">
-                    <a class="flex px-2.5 py-1.5 hover:text-slate-900 rounded align-center flex justify-center"
-                        href="https://mfaishalf.com/resume" target="_blank">Resume</a>
-                </li>
-            </ul>
-        </nav>
+<body class="font-sans bg-paper text-ink min-h-screen flex flex-col">
+    <header class="wrap">
+        <div class="flex items-baseline justify-between py-6 md:py-8 text-sm">
+            <a href="/" class="font-medium text-ink tracking-tight">Faishal Farras</a>
+            <nav aria-label="Main"><ul class="flex gap-6 md:gap-8">
+                <li><a class="text-ink transition-colors" aria-current="page" href="/works/">Works</a></li>
+                <li><a class="text-muted hover:text-ink transition-colors" href="/about/">About</a></li>
+                <li><a class="text-muted hover:text-ink transition-colors" href="https://mfaishalf.com/resume" target="_blank">Resume</a></li>
+            </ul></nav>
+        </div>
     </header>
 
-    <main class="py-20 pt-16 pb-28 px-8 md:px-24 md:pt-6 lg:px-36 xl:px-48 2xl:px-56">
-        <a href="/works"
-            class="inline-flex md:mt-8 text-slate-600 hover:text-slate-900 underline underline-offset-4">&larr;
+    <main class="wrap case flex-1 pb-8">
+        <a href="/works/"
+            class="inline-flex mt-4 text-sm text-muted hover:text-accent">&larr;
             Works</a>
 
         <!-- Intro -->
-        <h1 class="text-3xl md:text-5xl font-semibold pt-6 pb-2 lg:pt-8 text-slate-900 text-balance leading-tight">
+        <h1 class="text-4xl md:text-6xl font-medium tracking-tight leading-[1.05] pt-10 md:pt-14 pb-4 text-ink text-balance">
             Improve finding kost experience</h1>
         <p class="text-xl md:text-2xl font-medium text-slate-600 pb-10">Mamikos App - UI/UX Design</p>
-        <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border mb-10">
-            <img src="../../resources/mamikos-thumb.webp" loading="eager" width="1920" height="1080"
+        <div class="flex  mb-10">
+            <img src="/resources/mamikos-thumb.webp" loading="eager" width="1920" height="1080"
                 alt="Mamikos mobile app screens showing the home page, booking detail, and profile menu"
                 class="rounded-xl w-full h-auto">
         </div>
@@ -307,8 +295,8 @@
                     </dd>
                 </div>
             </dl>
-            <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border">
-                <img src="../../resources/mamikos/existing-app-analysis.webp" loading="lazy" width="1920" height="1080"
+            <div class="flex">
+                <img src="/resources/mamikos/existing-app-analysis.webp" loading="lazy" width="1920" height="1080"
                     alt="Existing app analysis diagram. Pain points are grouped by Search, Map Markers, Kost Browsing History, Chat with Tenants, and Kost Details. Gain points are listed below them."
                     class="rounded-xl w-full h-auto">
             </div>
@@ -390,8 +378,8 @@
                     </dd>
                 </div>
             </dl>
-            <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border mb-12">
-                <img src="../../resources/mamikos/how-might-we.webp" loading="lazy" width="1920" height="1080"
+            <div class="flex  mb-12">
+                <img src="/resources/mamikos/how-might-we.webp" loading="lazy" width="1920" height="1080"
                     alt="How might we and solution ideas" class="rounded-xl w-full h-auto">
             </div>
             <h5 class="text-xl font-semibold text-slate-900 pb-2">Prioritization Matrix</h5>
@@ -436,8 +424,8 @@
                 &lsquo;Profil&rsquo; menu and click the &lsquo;Pernah Dilihat&rsquo; menu. The existing path through the
                 &lsquo;Favorit&rsquo; menu stays available.</p>
             <div class="pb-12">
-                <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border">
-                    <img src="../../resources/mamikos/flow-kost-history.webp" loading="lazy" width="1920" height="1080"
+                <div class="flex">
+                    <img src="/resources/mamikos/flow-kost-history.webp" loading="lazy" width="1920" height="1080"
                         alt="Kost browsing history user flow. In the new flow, users go from Home to the Profil menu and click Pernah Dilihat. The existing path through the Favorit menu also leads to the Pernah Dilihat tab."
                         class="rounded-xl w-full h-auto">
                 </div>
@@ -449,8 +437,8 @@
                 &lsquo;Tanya Pemilik Kos&rsquo; button. There, they choose a chat template or write a new message, then
                 send it.</p>
             <div class="">
-                <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border">
-                    <img src="../../resources/mamikos/flow-chat.webp" loading="lazy" width="1920" height="1080"
+                <div class="flex">
+                    <img src="/resources/mamikos/flow-chat.webp" loading="lazy" width="1920" height="1080"
                         alt="Chat user flow before and after. Before: Kost details, Tanya Pemilik Kos button, choose chat template, click Kirim, redirected to roomchat, messages sent. After: Kost details, Tanya Pemilik Kos button, redirected to roomchat, then choose a chat template or write a new message, send messages, messages sent."
                         class="rounded-xl w-full h-auto">
                 </div>
@@ -466,8 +454,8 @@
                 improvements focus on the user experience: component placement, user flows, and the addition of new
                 elements, among others.</p>
             <div class="pb-12">
-                <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border">
-                    <img src="../../resources/mamikos/style-guide.webp" loading="lazy" width="1920" height="1080"
+                <div class="flex">
+                    <img src="/resources/mamikos/style-guide.webp" loading="lazy" width="1920" height="1080"
                         alt="Style guide with colors (Green Logo #27AB27, Green Primary #1BAB56, Green Secondary #6ED69B, Red Chat #E04205, Orange Warning #F39C12, Blue #0074DB, Black Text #2F2D38, White BG #FAFAFA), Lato typography, icons, navigation, buttons, and components."
                         class="rounded-xl w-full h-auto">
                 </div>
@@ -494,8 +482,8 @@
                 </div>
             </dl>
             <div class="pb-12">
-                <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border">
-                    <img src="../../resources/mamikos/search-page.webp" loading="lazy" width="1920" height="1080"
+                <div class="flex">
+                    <img src="/resources/mamikos/search-page.webp" loading="lazy" width="1920" height="1080"
                         alt="Search page before and after. A map button is added to the search bar, the Search Nearby button copy is adjusted, and search suggestions match the user location and area."
                         class="rounded-xl w-full h-auto">
                 </div>
@@ -521,8 +509,8 @@
                 </div>
             </dl>
             <div class="pb-12">
-                <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border">
-                    <img src="../../resources/mamikos/map-page.webp" loading="lazy" width="1920" height="1080"
+                <div class="flex">
+                    <img src="/resources/mamikos/map-page.webp" loading="lazy" width="1920" height="1080"
                         alt="Map page before and after. A button changes marker positions based on movement to a certain area, a legend explains the markers, and markers stay in place when the screen is swiped."
                         class="rounded-xl w-full h-auto">
                 </div>
@@ -543,8 +531,8 @@
                 </div>
             </dl>
             <div class="pb-12">
-                <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border">
-                    <img src="../../resources/mamikos/roomchat-page.webp" loading="lazy" width="1920" height="1080"
+                <div class="flex">
+                    <img src="/resources/mamikos/roomchat-page.webp" loading="lazy" width="1920" height="1080"
                         alt="Roomchat page before and after. The tenant last online status is displayed, and chat template options are included in the roomchat."
                         class="rounded-xl w-full h-auto">
                 </div>
@@ -565,8 +553,8 @@
                 </div>
             </dl>
             <div class="">
-                <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border">
-                    <img src="../../resources/mamikos/profile-menu-page.webp" loading="lazy" width="1920" height="1080"
+                <div class="flex">
+                    <img src="/resources/mamikos/profile-menu-page.webp" loading="lazy" width="1920" height="1080"
                         alt="Profile menu page before and after. A Pernah Dilihat menu is added for kost browsing history, and the Riwayat Kos menu is renamed Riwayat Sewa Kos."
                         class="rounded-xl w-full h-auto">
                 </div>
@@ -656,32 +644,27 @@
                 </div>
             </dl>
             <div class="pb-12">
-                <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border">
-                    <img src="../../resources/mamikos/iteration.webp" loading="lazy" width="1920" height="1080"
+                <div class="flex">
+                    <img src="/resources/mamikos/iteration.webp" loading="lazy" width="1920" height="1080"
                         alt="Improved roomchat page with a redesigned, collapsible chat template section that shows all quick questions."
                         class="rounded-xl w-full h-auto">
                 </div>
             </div>
         </section>
-        <a href="/works" class="inline-flex text-slate-600 hover:text-slate-900 underline underline-offset-4">&larr;
+        <a href="/works/" class="inline-flex mt-4 text-sm text-muted hover:text-accent">&larr;
             Works</a>
     </main>
 
-    <footer
-        class="flex flex-col md:px-24 lg:px-36 xl:px-48 2xl:px-56 lg:flex-row lg:justify-between items-center px-4 sm:py-7 py-4 gap-4 border-t border-slate-200">
-        <ul class="flex flex-row gap-0.5 md:gap-2 text-slate-600">
-            <li>
-                <a class="hover:text-slate-900 px-2.5 py-1.5 rounded underline underline-offset-4"
-                    href="mailto:ffarras00@gmail.com">Email</a>
-            </li>
-            <li>
-                <a class="hover:text-slate-900 px-2.5 py-1.5 rounded underline underline-offset-4"
-                    href="https://linkedin.com/in/mfaishalf" target="_blank">Linkedin</a>
-            </li>
-        </ul>
-        <span class="text-slate-400 text-center text-pretty lg:order-first">version one. made with love (and
-            tailwind).</span>
+    <footer class="wrap mt-24 md:mt-32">
+        <div class="flex flex-col gap-2 sm:flex-row sm:justify-between border-t border-hair py-8 text-sm text-muted">
+            <span>&copy; Faishal Farras &middot; Jakarta</span>
+            <ul class="flex gap-6">
+                <li><a class="hover:text-accent transition-colors" href="mailto:ffarras00@gmail.com">Email</a></li>
+                <li><a class="hover:text-accent transition-colors" href="https://linkedin.com/in/mfaishalf" target="_blank">LinkedIn</a></li>
+            </ul>
+        </div>
     </footer>
+    <script src="/js/motion.js"></script>
 </body>
 
 </html>

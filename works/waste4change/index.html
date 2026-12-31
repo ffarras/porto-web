@@ -1,4 +1,5 @@
-<html>
+<!doctype html>
+<html lang="en">
 
 <head>
     <title>Waste4Change Website Redesign (Case Study) - Faishal Farras</title>
@@ -21,54 +22,41 @@
     <meta name="twitter:image" content="https://mfaishalf.com/resources/OG-Image.png">
 
     <meta charset="UTF-8">
-    <link rel="icon" href="../../resources/favicon.ico">
+    <link rel="icon" href="/resources/favicon.ico">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="../../style/tailwind.css" rel="stylesheet">
-    <link href="../../style/index.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <link rel="stylesheet" href="/style/tailwind.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Momo+Trust+Sans:wght@400;500;600;700&display=swap">
     <script defer src="https://cloud.umami.is/script.js"
         data-website-id="012f7dfe-f1fb-4119-9e3e-c40cc86e60bc"></script>
+    <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("js")</script>
+    <link rel="stylesheet" href="/style/motion.css">
 </head>
 
-<body class="font-sans bg-white">
-    <header
-        class="flex flex-col gap-3 lg:flex-row justify-between p-4 sm:py-6 md:px-24 lg:px-36 xl:px-48 2xl:px-56 align-center flex-wrap border-b border-slate-200">
-        <a href="/">
-            <div class="flex gap-4 items-center justify-center">
-                <h1 class="text-2xl font-semibold">Faishal Farras</h1>
-                <h2 class="text-md text-slate-600">UI/UX Engineer</h2>
-            </div>
-        </a>
-        <nav class="flex align-center justify-center w-full lg:w-fit">
-            <ul class="flex flex-row gap-1 sm:gap-5 xl:gap-7 items-end sm:items-center font-medium text-slate-600">
-                <li class="">
-                    <a class="flex px-2.5 py-1.5 hover:text-slate-900 rounded bg-slate-200 align-center flex justify-center"
-                        href="/works">Works</a>
-                </li>
-                <li class="">
-                    <a class="flex px-2.5 py-1.5 hover:text-slate-900 rounded align-center flex justify-center"
-                        href="/about">About</a>
-                </li>
-          
-                <li class="">
-                    <a class="flex px-2.5 py-1.5 hover:text-slate-900 rounded align-center flex justify-center"
-                        href="https://mfaishalf.com/resume" target="_blank">Resume</a>
-                </li>
-            </ul>
-        </nav>
+<body class="font-sans bg-paper text-ink min-h-screen flex flex-col">
+    <header class="wrap">
+        <div class="flex items-baseline justify-between py-6 md:py-8 text-sm">
+            <a href="/" class="font-medium text-ink tracking-tight">Faishal Farras</a>
+            <nav aria-label="Main"><ul class="flex gap-6 md:gap-8">
+                <li><a class="text-ink transition-colors" aria-current="page" href="/works/">Works</a></li>
+                <li><a class="text-muted hover:text-ink transition-colors" href="/about/">About</a></li>
+                <li><a class="text-muted hover:text-ink transition-colors" href="https://mfaishalf.com/resume" target="_blank">Resume</a></li>
+            </ul></nav>
+        </div>
     </header>
 
-    <main class="py-20 pt-16 pb-28 px-8 md:px-24 md:pt-6 lg:px-36 xl:px-48 2xl:px-56">
-        <a href="/works"
-            class="inline-flex md:mt-8 text-slate-600 hover:text-slate-900 underline underline-offset-4">&larr;
+    <main class="wrap case flex-1 pb-8">
+        <a href="/works/"
+            class="inline-flex mt-4 text-sm text-muted hover:text-accent">&larr;
             Works</a>
 
         <!-- Intro -->
-        <h1 class="text-3xl md:text-5xl font-semibold pt-6 pb-2 lg:pt-8 text-slate-900 text-balance leading-tight">
+        <h1 class="text-4xl md:text-6xl font-medium tracking-tight leading-[1.05] pt-10 md:pt-14 pb-4 text-ink text-balance">
             Encourage user interest in waste recycling</h1>
         <p class="text-xl md:text-2xl font-medium text-slate-600 pb-10">Waste4Change Website - UX Research</p>
-        <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border mb-10">
-            <img src="../../resources/w4c-thumb.webp" loading="eager"
+        <div class="flex  mb-10">
+            <img src="/resources/w4c-thumb.webp" loading="eager"
                 alt="Waste4Change website homepage shown on a desktop monitor, with the headline Daur Ulang Sampah Demi Bumi Yang Lebih Hijau and recycling statistics"
                 class="rounded-xl w-full h-auto">
         </div>
@@ -278,8 +266,8 @@
                     </dd>
                 </div>
             </dl>
-            <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border mb-12">
-                <img src="../../resources/waste4change/pain-points.webp" loading="lazy" width="1920" height="1080"
+            <div class="flex  mb-12">
+                <img src="/resources/waste4change/pain-points.webp" loading="lazy" width="1920" height="1080"
                     alt="Pain points diagram grouped by Homepage, Waste Sending Flow, Reward Point, and Program Impact."
                     class="rounded-xl w-full h-auto">
             </div>
@@ -328,8 +316,8 @@
                         difference in protecting our environment.&rdquo;</dd>
                 </div>
             </dl>
-            <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border">
-                <img src="../../resources/waste4change/user-persona.webp" loading="lazy" width="1920" height="1080"
+            <div class="flex">
+                <img src="/resources/waste4change/user-persona.webp" loading="lazy" width="1920" height="1080"
                     alt="User persona Dina Setiawati, a 32-year-old copywriter and mother in Jakarta, with her habits, pain points, goals, and a quote about small actions protecting the environment."
                     class="rounded-xl w-full h-auto">
             </div>
@@ -381,8 +369,8 @@
                     </dd>
                 </div>
             </dl>
-            <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border">
-                <img src="../../resources/waste4change/how-might-we.webp" loading="lazy" width="1920" height="1080"
+            <div class="flex">
+                <img src="/resources/waste4change/how-might-we.webp" loading="lazy" width="1920" height="1080"
                     alt="How might we and solution ideas for the homepage, waste sending flow, and reward and impact."
                     class="rounded-xl w-full h-auto">
             </div>
@@ -391,8 +379,8 @@
                 haven't signed in. A confirmation page has been included to ensure that all information is correct
                 before users send their waste.</p>
             <div class="pb-12">
-                <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border">
-                    <img src="../../resources/waste4change/flow-sending-waste.png" loading="lazy" width="1920"
+                <div class="flex">
+                    <img src="/resources/waste4change/flow-sending-waste.png" loading="lazy" width="1920"
                         height="1080" alt="Sending waste user flow." class="rounded-xl w-full h-auto">
                 </div>
             </div>
@@ -401,8 +389,8 @@
             <p class="text-base text-slate-700 text-pretty pb-6">Users can now give a review about their waste sending
                 activity, which can be displayed on the website homepage, or share it to their social media.</p>
             <div class="">
-                <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border">
-                    <img src="../../resources/waste4change/flow-redeem-review-share.png" loading="lazy" width="1920"
+                <div class="flex">
+                    <img src="/resources/waste4change/flow-redeem-review-share.png" loading="lazy" width="1920"
                         height="1080" alt="Redeem point, give review, and share activity user flow."
                         class="rounded-xl w-full h-auto">
                 </div>
@@ -456,8 +444,8 @@
                         show their contributions and encourage others to do the same.</dd>
                 </div>
             </dl>
-            <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border">
-                <img src="../../resources/waste4change/wireframes.webp" loading="lazy" width="1920" height="1080"
+            <div class="flex">
+                <img src="/resources/waste4change/wireframes.webp" loading="lazy" width="1920" height="1080"
                     alt="Six low-fidelity wireframes: Homepage, Waste Sending Confirmation page, Profil page, Setoran page, Poin page, and Laporan Setoran page."
                     class="rounded-xl w-full h-auto">
             </div>
@@ -515,8 +503,8 @@
                     </dd>
                 </div>
             </dl>
-            <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border">
-                <img src="../../resources/waste4change/usability-testing.webp" loading="lazy" width="1920" height="1080"
+            <div class="flex">
+                <img src="/resources/waste4change/usability-testing.webp" loading="lazy" width="1920" height="1080"
                     alt="Usability testing summary with participant detail, five tasks, an SEQ score of 6 out of 7, and three findings."
                     class="rounded-xl w-full h-auto">
             </div>
@@ -546,32 +534,27 @@
                 </div>
             </dl>
             <div class="pb-12">
-                <div class="flex bg-white p-3 md:p-4 rounded-3xl border-slate-300 border">
-                    <img src="../../resources/waste4change/iteration.webp" loading="lazy" width="1920" height="1080"
+                <div class="flex">
+                    <img src="/resources/waste4change/iteration.webp" loading="lazy" width="1920" height="1080"
                         alt="Three numbered improvements: regular and partner programs in one display, a give review button on the homepage, and Setoran and Poin links in the profile dropdown menu."
                         class="rounded-xl w-full h-auto">
                 </div>
             </div>
         </section>
-        <a href="/works" class="inline-flex text-slate-600 hover:text-slate-900 underline underline-offset-4">&larr;
+        <a href="/works/" class="inline-flex mt-4 text-sm text-muted hover:text-accent">&larr;
             Works</a>
     </main>
 
-    <footer
-        class="flex flex-col md:px-24 lg:px-36 xl:px-48 2xl:px-56 lg:flex-row lg:justify-between items-center px-4 sm:py-7 py-4 gap-4 border-t border-slate-200">
-        <ul class="flex flex-row gap-0.5 md:gap-2 text-slate-600">
-            <li>
-                <a class="hover:text-slate-900 px-2.5 py-1.5 rounded underline underline-offset-4"
-                    href="mailto:ffarras00@gmail.com">Email</a>
-            </li>
-            <li>
-                <a class="hover:text-slate-900 px-2.5 py-1.5 rounded underline underline-offset-4"
-                    href="https://linkedin.com/in/mfaishalf" target="_blank">Linkedin</a>
-            </li>
-        </ul>
-        <span class="text-slate-400 text-center text-pretty lg:order-first">version one. made with love (and
-            tailwind).</span>
+    <footer class="wrap mt-24 md:mt-32">
+        <div class="flex flex-col gap-2 sm:flex-row sm:justify-between border-t border-hair py-8 text-sm text-muted">
+            <span>&copy; Faishal Farras &middot; Jakarta</span>
+            <ul class="flex gap-6">
+                <li><a class="hover:text-accent transition-colors" href="mailto:ffarras00@gmail.com">Email</a></li>
+                <li><a class="hover:text-accent transition-colors" href="https://linkedin.com/in/mfaishalf" target="_blank">LinkedIn</a></li>
+            </ul>
+        </div>
     </footer>
+    <script src="/js/motion.js"></script>
 </body>
 
 </html>

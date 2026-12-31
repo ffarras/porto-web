@@ -1,4 +1,5 @@
-<html>
+<!doctype html>
+<html lang="en">
 
 <head>
     <title>Faishal Farras - UI/UX Engineer and Wordpress Developer</title>
@@ -21,135 +22,103 @@
     <meta name="twitter:image" content="https://mfaishalf.com/resources/OG-Image.png">
 
     <meta charset="UTF-8">
-    <link rel="icon" href="./resources/favicon.ico">
+    <link rel="icon" href="/resources/favicon.ico">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link href="./style/tailwind.css" rel="stylesheet">
-    <link href="./style/index.css" rel="stylesheet">
-    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <link rel="stylesheet" href="/style/tailwind.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Momo+Trust+Sans:wght@400;500;600;700&display=swap">
     <script defer src="https://cloud.umami.is/script.js"
         data-website-id="012f7dfe-f1fb-4119-9e3e-c40cc86e60bc"></script>
+    <script>if(!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("js")</script>
+    <link rel="stylesheet" href="/style/motion.css">
 </head>
 
-<body class="font-sans bg-white">
-    <header
-        class="flex flex-col gap-3 lg:flex-row justify-between p-4 sm:py-6 md:px-24 lg:px-36 xl:px-48 2xl:px-56 align-center flex-wrap border-b border-slate-300">
-        <a href="/">
-            <div class="flex gap-4 items-center justify-center">
-                <h1 class="text-2xl font-semibold">Faishal Farras</h1>
-                <h2 class="text-md text-slate-600">UI/UX Engineer</h2>
-            </div>
-        </a>
-        <!-- <input id="menu" type="checkbox" class="hidden">
-        <label for="menu" tabindex="0" class="sm:hidden flex">
-            <img src="./resources/hamburger-menu.svg" alt="">
-        </label> -->
-        <nav class="flex align-center justify-center w-full lg:w-fit">
-            <ul class="flex flex-row gap-1 sm:gap-5 xl:gap-7 items-end sm:items-center font-medium text-slate-600">
-                <li class="">
-                    <a class="flex px-2.5 py-1.5 hover:text-slate-900 rounded-sm align-center flex justify-center"
-                        href="/works">Works</a>
-                </li>
-                <li class="">
-                    <a class="flex px-2.5 py-1.5 hover:text-slate-900 rounded-sm align-center flex justify-center"
-                        href="/about">About</a>
-                </li>
-          <li class="">
-                    <a class="flex px-2.5 py-1.5 hover:text-slate-900 rounded-sm align-center flex justify-center"
-                        href="https://mfaishalf.com/resume" target="_blank">Resume</a>
-                </li>
-            </ul>
-        </nav>
+<body class="font-sans bg-paper text-ink min-h-screen flex flex-col">
+    <header class="wrap">
+        <div class="flex items-baseline justify-between py-6 md:py-8 text-sm">
+            <a href="/" class="font-medium text-ink tracking-tight">Faishal Farras</a>
+            <nav aria-label="Main"><ul class="flex gap-6 md:gap-8">
+                <li><a class="text-muted hover:text-ink transition-colors" href="/works/">Works</a></li>
+                <li><a class="text-muted hover:text-ink transition-colors" href="/about/">About</a></li>
+                <li><a class="text-muted hover:text-ink transition-colors" href="https://mfaishalf.com/resume" target="_blank">Resume</a></li>
+            </ul></nav>
+        </div>
     </header>
 
-    <main class="py-20 px-8 md:px-24 lg:px-36 xl:px-48 2xl:px-56 pb-28">
-        <h1 class="text-5xl font-semibold lg:py-4 pb-6 text-slate-900 text-balance">From ideas to code, and everything
-            in between.</h1>
-        <h3 class="text-xl text-slate-700 pb-4 lg:text-pretty">Faishal is a designer and engineer based in
-            Jakarta, currently
-            designing UIs and managing Wordpress websites at Lentera Teknologi.
-            Passionate in finding the perfect design fit within technical boundaries.</h3>
-        <ul class="flex flex-row gap-6 pb-20">
-            <li class="flex group">
-                <a class="p-1" href="mailto:ffarras00@gmail.com">
-                    <svg width="32" height="32" viewBox="0 0 24 24" class="fill-slate-500"
-                        xmlns="http://www.w3.org/2000/svg" fill="none">
-                        <path class="fill-slate-500 group-hover:fill-slate-900"
-                            d="M4 20C3.45 20 2.97933 19.8043 2.588 19.413C2.19667 19.0217 2.00067 18.5507 2 18V6C2 5.45 2.196 4.97933 2.588 4.588C2.98 4.19667 3.45067 4.00067 4 4H20C20.55 4 21.021 4.196 21.413 4.588C21.805 4.98 22.0007 5.45067 22 6V18C22 18.55 21.8043 19.021 21.413 19.413C21.0217 19.805 20.5507 20.0007 20 20H4ZM12 13L20 8V6L12 11L4 6V8L12 13Z"
-                            fill="black" />
-                    </svg>
-                </a>
-            </li>
-            <li class="flex group">
-                <a class="p-1" href="https://linkedin.com/in/mfaishalf" target="_blank">
-                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path class="fill-slate-500 group-hover:fill-slate-900"
-                            d="M18.336 18.339H15.671V14.162C15.671 13.166 15.651 11.884 14.281 11.884C12.892 11.884 12.68 12.968 12.68 14.089V18.339H10.014V9.75H12.574V10.92H12.609C12.967 10.246 13.837 9.533 15.137 9.533C17.837 9.533 18.337 11.311 18.337 13.625L18.336 18.339ZM7.004 8.575C6.80056 8.57526 6.59906 8.53537 6.41106 8.45761C6.22307 8.37984 6.05227 8.26574 5.90846 8.12184C5.76465 7.97793 5.65065 7.80706 5.57301 7.61901C5.49537 7.43097 5.4556 7.22944 5.456 7.026C5.4562 6.71983 5.54718 6.4206 5.71744 6.16615C5.8877 5.91169 6.12959 5.71343 6.41253 5.59645C6.69547 5.47947 7.00674 5.44902 7.30698 5.50894C7.60722 5.56886 7.88296 5.71648 8.09931 5.93311C8.31566 6.14974 8.46291 6.42566 8.52245 6.72598C8.58199 7.0263 8.55113 7.33753 8.43378 7.62032C8.31644 7.9031 8.11787 8.14474 7.86319 8.31467C7.60851 8.4846 7.30917 8.5752 7.003 8.575M8.339 18.339H5.667V9.75H8.34L8.339 18.339ZM19.67 3H4.33C3.594 3 3 3.58 3 4.297V19.703C3 20.42 3.594 21 4.328 21H19.667C20.4 21 21 20.42 21 19.703V4.297C21 3.581 20.4 3 19.666 3H19.67Z"
-                            fill="black" />
-                    </svg>
-                </a>
-            </li>
-        </ul>
-        <h4 class="text-3xl font-semibold py-8 text-slate-900">Selected Works</h4>
-        <section class="grid md:grid-cols-2 gap-6 lg:gap-10">
-            <a href="https://sigmakicks.com/" target="_blank"
-                class="group bg-white p-5 lg:p-6 !pb-8 rounded-3xl border-slate-300 border hover:shadow-xl hover:transition-shadow">
-                <div class="flex flex-col">
-                    <img src="../resources/sigma-thumb.webp" alt="Sigma Kicks thumbnail" class="rounded-xl">
-                    <span
-                        class="text-xl xs:text-2xl text-slate-900 font-medium py-4 pb-1.5 group-hover:underline group-hover:underline-offset-8">Building a brand-owned storefront for a purpose-driven sneaker brand</span>
-                    <span class="text-lg font-medium text-slate-700">Sigma Kicks</span>
-                    <span class="text-slate-700">Wordpress Design and Development</span>
+    <main class="wrap flex-1">
+        <section class="pt-12 md:pt-24 pb-16 md:pb-24">
+            <h1 class="text-5xl sm:text-6xl lg:text-7xl font-medium tracking-tight leading-[1.02] text-ink text-balance max-w-4xl">From ideas to code, and everything in between.</h1>
+            <p class="mt-8 md:mt-10 text-lg md:text-xl leading-relaxed text-muted max-w-2xl text-pretty">Faishal is a designer and engineer based in Jakarta, currently designing UIs and managing Wordpress websites at Lentera Teknologi. Passionate in finding the perfect design fit within technical boundaries.</p>
+            <p class="mt-6 flex gap-6 text-sm">
+                <a class="text-ink underline underline-offset-4 decoration-hair hover:decoration-accent hover:text-accent transition-colors" href="mailto:ffarras00@gmail.com">Email</a>
+                <a class="text-ink underline underline-offset-4 decoration-hair hover:decoration-accent hover:text-accent transition-colors" href="https://linkedin.com/in/mfaishalf" target="_blank">LinkedIn</a>
+            </p>
+        </section>
+        <section aria-labelledby="sel">
+            <div class="flex items-baseline justify-between pb-4">
+                <h2 id="sel" class="text-sm text-muted">Selected Works</h2>
+                <a href="/works/" class="text-sm text-muted hover:text-accent transition-colors">All works &rarr;</a>
+            </div>
+            <ul class="border-b border-hair">
+<li><a href="https://sigmakicks.com/" target="_blank" rel="noopener" class="row group flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6 md:gap-8 py-6 md:py-7 border-t border-hair hover:[&_.title]:underline hover:[&_.title]:text-accent">
+                <img src="/resources/sigma-thumb.webp" alt="Sigma Kicks thumbnail" loading="lazy" class="w-full sm:w-48 md:w-52 aspect-[16/10] object-cover rounded-sm shrink-0 bg-slate-100">
+                <div class="min-w-0 flex-1">
+                    <h3 class="title text-xl md:text-2xl font-medium tracking-tight leading-snug text-ink underline-offset-4 decoration-1 text-pretty">Building a brand-owned storefront for a purpose-driven sneaker brand</h3>
+                    <p class="mt-1 text-muted">Sigma Kicks</p>
                 </div>
-            </a>
-            <a href="https://wahanaprimasejati.com/" target="_blank"
-                class="group bg-white p-5 lg:p-6 !pb-8 rounded-3xl border-slate-300 border hover:shadow-xl hover:transition-shadow">
-                <div class="flex flex-col"><img src="../resources/wps-thumb.webp" alt="WPS thumbnail"
-                        class="rounded-xl"><span
-                        class="text-xl xs:text-2xl text-slate-900 font-medium py-4 pb-1.5 group-hover:underline group-hover:underline-offset-8">Establishing a digital presence for a downstream palm oil company</span>
-                    <span class="text-lg font-medium text-slate-700">Wahana Prima Sejati</span>
-                    <span class="text-slate-700">Wordpress Design and Development</span>
+                <div class="flex items-start sm:items-center justify-between gap-4 sm:w-56 text-left text-sm text-muted">
+                    <span>Wordpress Design and Development</span>
+                    <span aria-hidden="true" class="arrow text-lg transition-transform duration-200 group-hover:translate-x-1.5 group-hover:text-accent">&#8599;</span>
                 </div>
-            </a>
-            <a href="https://www.first-resources.com/" target="_blank"
-                class="group bg-white p-5 lg:p-6 !pb-8 rounded-3xl border-slate-300 border hover:shadow-xl hover:transition-shadow">
-                <div class="flex flex-col"><img src="../resources/fr-thumb.webp" alt="First Resources thumbnail"
-                        class="rounded-xl">
-                    <span
-                        class="text-xl xs:text-2xl text-slate-900 font-medium py-4 pb-1.5 group-hover:underline group-hover:underline-offset-8">Streamlining
-                        announcements for investor updates</span>
-                    <span class="text-lg font-medium text-slate-700">First Resources Ltd</span>
-                    <span class="text-slate-700">Wordpress Custom Solutions</span>
+            </a></li>
+<li><a href="https://wahanaprimasejati.com/" target="_blank" rel="noopener" class="row group flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6 md:gap-8 py-6 md:py-7 border-t border-hair hover:[&_.title]:underline hover:[&_.title]:text-accent">
+                <img src="/resources/wps-thumb.webp" alt="WPS thumbnail" loading="lazy" class="w-full sm:w-48 md:w-52 aspect-[16/10] object-cover rounded-sm shrink-0 bg-slate-100">
+                <div class="min-w-0 flex-1">
+                    <h3 class="title text-xl md:text-2xl font-medium tracking-tight leading-snug text-ink underline-offset-4 decoration-1 text-pretty">Establishing a digital presence for a downstream palm oil company</h3>
+                    <p class="mt-1 text-muted">Wahana Prima Sejati</p>
                 </div>
-            </a>
-            <a href="/works/beomho/"
-                class="group bg-white p-5 lg:p-6 !pb-8 rounded-3xl border-slate-300 border hover:shadow-xl hover:transition-shadow">
-                <div class="flex flex-col"><img src="./resources/beomho-thumb.webp" alt="BeomhoTS Thumbnail"
-                        class="rounded-xl"><span
-                        class="text-xl xs:text-2xl text-slate-900 font-medium py-4 pb-1.5 group-hover:underline group-hover:underline-offset-8">Real-time
-                        environment
-                        monitoring system</span>
-                    <span class="text-lg font-medium text-slate-700">Works at BeomhoTS</span>
-                    <span class="text-slate-700">UI/UX Design and Engineering</span>
+                <div class="flex items-start sm:items-center justify-between gap-4 sm:w-56 text-left text-sm text-muted">
+                    <span>Wordpress Design and Development</span>
+                    <span aria-hidden="true" class="arrow text-lg transition-transform duration-200 group-hover:translate-x-1.5 group-hover:text-accent">&#8599;</span>
                 </div>
-            </a>
+            </a></li>
+<li><a href="https://www.first-resources.com/" target="_blank" rel="noopener" class="row group flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6 md:gap-8 py-6 md:py-7 border-t border-hair hover:[&_.title]:underline hover:[&_.title]:text-accent">
+                <img src="/resources/fr-thumb.webp" alt="First Resources thumbnail" loading="lazy" class="w-full sm:w-48 md:w-52 aspect-[16/10] object-cover rounded-sm shrink-0 bg-slate-100">
+                <div class="min-w-0 flex-1">
+                    <h3 class="title text-xl md:text-2xl font-medium tracking-tight leading-snug text-ink underline-offset-4 decoration-1 text-pretty">Streamlining announcements for investor updates</h3>
+                    <p class="mt-1 text-muted">First Resources Ltd</p>
+                </div>
+                <div class="flex items-start sm:items-center justify-between gap-4 sm:w-56 text-left text-sm text-muted">
+                    <span>Wordpress Custom Solutions</span>
+                    <span aria-hidden="true" class="arrow text-lg transition-transform duration-200 group-hover:translate-x-1.5 group-hover:text-accent">&#8599;</span>
+                </div>
+            </a></li>
+<li><a href="/works/beomho/" class="row group flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-6 md:gap-8 py-6 md:py-7 border-t border-hair hover:[&_.title]:underline hover:[&_.title]:text-accent">
+                <img src="/resources/beomho-thumb.webp" alt="BeomhoTS Thumbnail" loading="lazy" class="w-full sm:w-48 md:w-52 aspect-[16/10] object-cover rounded-sm shrink-0 bg-slate-100">
+                <div class="min-w-0 flex-1">
+                    <h3 class="title text-xl md:text-2xl font-medium tracking-tight leading-snug text-ink underline-offset-4 decoration-1 text-pretty">Real-time environment monitoring system</h3>
+                    <p class="mt-1 text-muted">Works at BeomhoTS</p>
+                </div>
+                <div class="flex items-start sm:items-center justify-between gap-4 sm:w-56 text-left text-sm text-muted">
+                    <span>UI/UX Design and Engineering</span>
+                    <span aria-hidden="true" class="arrow text-lg transition-transform duration-200 group-hover:translate-x-1.5 group-hover:text-accent">&rarr;</span>
+                </div>
+            </a></li>
+</ul>
         </section>
     </main>
 
-    <footer
-        class="flex flex-col md:px-24 lg:px-36 xl:px-48 2xl:px-56 lg:flex-row lg:justify-between items-center px-4 sm:py-7 py-4 gap-4 border-t border-slate-300">
-        <ul class="flex flex-row gap-0.5 md:gap-2 text-slate-600">
-            <li>
-                <a class="hover:text-slate-900 px-2.5 py-1.5 rounded-sm underline underline-offset-4"
-                    href="mailto:ffarras00@gmail.com">Email</a>
-            </li>
-            <li>
-                <a class="hover:text-slate-900 px-2.5 py-1.5 rounded-sm underline underline-offset-4"
-                    href="https://linkedin.com/in/mfaishalf" target="_blank">Linkedin</a>
-            </li>
-        </ul>
-        <span class="text-slate-400 text-center text-pretty lg:order-first">version one. made with love (and
-            tailwind).</span>
+    <footer class="wrap mt-24 md:mt-32">
+        <div class="flex flex-col gap-2 sm:flex-row sm:justify-between border-t border-hair py-8 text-sm text-muted">
+            <span>&copy; Faishal Farras &middot; Jakarta</span>
+            <ul class="flex gap-6">
+                <li><a class="hover:text-accent transition-colors" href="mailto:ffarras00@gmail.com">Email</a></li>
+                <li><a class="hover:text-accent transition-colors" href="https://linkedin.com/in/mfaishalf" target="_blank">LinkedIn</a></li>
+            </ul>
+        </div>
     </footer>
+    <script src="/js/motion.js"></script>
 </body>
 
 </html>
